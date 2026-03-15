@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS users(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+name TEXT,
+email TEXT,
+password TEXT,
+role TEXT
+);
+
+CREATE TABLE IF NOT EXISTS attendance(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+employee_id INTEGER,
+date TEXT,
+check_in TEXT,
+check_out TEXT
+);
+
+CREATE TABLE IF NOT EXISTS income(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+employee_id INTEGER,
+date TEXT,
+amount REAL
+);
